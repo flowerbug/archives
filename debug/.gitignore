@@ -1,0 +1,9 @@
+*.orig
+*.gz
+archives
+e0*
+st0*
+logfiles/
+static/
+tests/*
+tmp/
